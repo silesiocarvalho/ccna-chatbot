@@ -1,0 +1,12 @@
+langchain==0.3.23
+langchain-community==0.3.21
+langchain-chroma==0.2.3
+langchain-groq==0.3.8
+langchain-huggingface==0.1.2
+langchain-text-splitters==0.3.8
+sentence-transformers==5.4.1
+chromadb==0.6.3
+gradio==5.25.1
+pypdf==5.4.0
+python-dotenv==1.1.0
+cryptography>=3.1
